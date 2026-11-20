@@ -69,7 +69,7 @@ Scope {
                                 anchors {
                                     centerIn: parent
                                 }
-                                text: modelData.id //+ " " + modelData.monitor.name
+                                text:"" //modelData.id //+ " " + modelData.monitor.name
                                 color: modelData.focused ? "red" : "#a9b1d6"
 
                                 font.pixelSize: 10
