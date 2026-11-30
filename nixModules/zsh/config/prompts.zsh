@@ -53,7 +53,7 @@ elif [[ "$HOST" == "Udun" ]]; then
 else 
   local my_host_color='red'
 fi
-export PS1='${vcs_info_msg_0_}[%F{$my_host_color}%m%f]%d%1(j. %F{yellow}%j%f.)%F{$my_host_color}>%f '
+export PS1='${vcs_info_msg_0_}[%n@%F{$my_host_color}%m%f]%d%1(j. %F{yellow}%j%f.)%F{$my_host_color}>%f '
 # NOTE that the use of single-quotes + the `prompt_subst` thing above are
 # required to make the vcs_info part update every time the prompt is shown.
 
