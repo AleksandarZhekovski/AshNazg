@@ -3,8 +3,8 @@
 hl.monitor({ output = "eDP-1", mode = "preferred", position = "0x0", scale = 1 })
 
 -- -- Dock outputs
-hl.monitor({ output = "DP-4", mode = "preferred", position = "0x-1080", scale = 1 })
-hl.monitor({ output = "DP-7", mode = "preferred", position = "1920x-1080", scale = 1 })
+hl.monitor({ output = "DP-3", mode = "preferred", position = "0x-1080", scale = 1 })
+hl.monitor({ output = "DP-5", mode = "preferred", position = "1920x-1080", scale = 1 })
 
 -- -- Generic
 hl.monitor({ output = "", mode = "preferred", position = "0x-1080", scale = 1 })
