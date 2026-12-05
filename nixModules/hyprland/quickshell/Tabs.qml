@@ -8,7 +8,7 @@ Scope {
         model: Quickshell.screens
 
         PanelWindow { // qmllint disable uncreatable-type
-            id: leftSidePanel
+            id: topTabsLine 
 
             required property var modelData
             screen: modelData
@@ -62,7 +62,7 @@ Scope {
                                     left: parent.left
                                 }
                                 height: 4
-                                color: leftSidePanel.screen.name == modelData.monitor.name ? "#8000FF00" : "#80666666"
+                                color: topTabsLine.screen.name == modelData.monitor.name ? "#8000FF00" : "#80666666"
                             }
 
                             Text {

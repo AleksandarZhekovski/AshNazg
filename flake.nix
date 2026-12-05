@@ -3,16 +3,16 @@
 
   inputs = {
     nixpkgs-stable = {
-      url = "github:NixOs/nixpkgs/nixos-26.05";
+      url = "github:NixOs/nixpkgs/nixos-26.11";
     };
 
     nixpkgs-unstable = {
       url = "github:NixOs/nixpkgs/nixos-unstable";
     };
 
-    nix-minecraft = {
-      url = "github:Infinidoge/nix-minecraft";
-    };
+    # nix-minecraft = {
+    #   url = "github:Infinidoge/nix-minecraft";
+    # };
 
     nvf = {
       url = "github:notashelf/nvf";

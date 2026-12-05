@@ -4,7 +4,7 @@
     ./citrix-workspace
     ./gaming
     ./hyprland
-    ./mc-server
+    # ./mc-server
     ./misc
     ./nvf
     ./pi-hole
